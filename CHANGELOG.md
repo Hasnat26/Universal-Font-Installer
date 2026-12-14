@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.0] - Unreleased (pre-release)
+
+### Added
+- Linux (`install.sh`) and macOS (`install.zsh`) installers with the same menu, verification, rollback and manifest-based uninstall
+- `core/fonts.tsv` (generated from the catalog) so shell installers need no JSON parser
+- Lifecycle tests on Linux and macOS runners; docs for Windows, Linux, macOS, security architecture, troubleshooting
+- `.gitattributes` to keep shell scripts on LF line endings
+
+### Fixed
+- The installer's placeholder check also fired after `set-username` had run, blocking every install
+- zsh deleted the temporary folder early (EXIT trap fired when a function returned)
+
+
 ## [0.1.0] - Unreleased (pre-release)
 
 ### Added

@@ -1,5 +1,5 @@
 <#
-  Universal Font Installer - Windows installer (v0.1.0, pre-release)
+  Universal Font Installer - Windows installer (v0.2.0, pre-release)
 
   Bangla-First. Secure by Design. One Command Installation.
 
@@ -15,7 +15,7 @@
     UFI_CHOICE   Menu option to run without prompting (1-8)
     UFI_YES      Set to 1 to skip confirmation prompts
     UFI_DRYRUN   Set to 1 to show the plan without installing anything
-    UFI_REF      Git tag/branch to read the catalog from (default: v0.1.0)
+    UFI_REF      Git tag/branch to read the catalog from (default: v0.2.0)
     UFI_BASEURL  Read catalog from another URL or a local folder (testing)
 #>
 
@@ -23,9 +23,9 @@ function Invoke-UniversalFontInstaller {
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue'
 
-    $Version      = '0.1.0'
+    $Version      = '0.2.0'
     $Repo         = 'Hasnat26/Universal-Font-Installer'
-    $Ref          = if ($env:UFI_REF) { $env:UFI_REF } else { 'v0.1.0' }
+    $Ref          = if ($env:UFI_REF) { $env:UFI_REF } else { 'v0.2.0' }
     $BaseUrl      = if ($env:UFI_BASEURL) { $env:UFI_BASEURL.TrimEnd('/', '\') } else { "https://raw.githubusercontent.com/$Repo/$Ref" }
     $Auto         = ($env:UFI_YES -eq '1')
     $DryRun       = ($env:UFI_DRYRUN -eq '1')

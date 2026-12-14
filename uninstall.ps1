@@ -11,7 +11,7 @@ try {
     if ($local -and (Test-Path -LiteralPath $local)) {
         & $local
     } else {
-        $ref = if ($env:UFI_REF) { $env:UFI_REF } else { 'v0.1.0' }
+        $ref = if ($env:UFI_REF) { $env:UFI_REF } else { 'v0.2.0' }
         Invoke-Expression (Invoke-RestMethod "https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/$ref/install.ps1")
     }
 } finally {

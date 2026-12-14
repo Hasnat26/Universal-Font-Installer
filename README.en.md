@@ -2,9 +2,9 @@
 
 **Bangla-First. Secure by Design. One Command Installation.**
 
-[বাংলা README](README.md) · `v0.1.0` (pre-release) · Windows 10/11 · License: MIT
+[বাংলা README](README.md) · `v0.2.0` (pre-release) · Windows · Linux · macOS · License: MIT
 
-> **Pre-release.** The Windows installer is ready and is smoke-tested on a real Windows runner in GitHub Actions. Linux and macOS installers are coming.
+> **Pre-release.** All three installers are tested automatically on real Windows, Linux and macOS runners in GitHub Actions. macOS has not yet been tested on a physical Mac.
 
 ## Why
 
@@ -17,18 +17,32 @@ This tool installs **verified** fonts from **official upstream sources**, **chec
 ## Quick install (Windows)
 
 ```powershell
-irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.1.0/install.ps1 | iex
+irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.ps1 | iex
 ```
 
 ### Safer: download, review, then run (recommended)
 
 ```powershell
-irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.1.0/install.ps1 -OutFile install.ps1
+irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.ps1 -OutFile install.ps1
 notepad install.ps1
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
 A menu lets you install Bangla Unicode, design or English fonts, install everything recommended, check, update, or uninstall. Uninstall removes **only** fonts this tool installed.
+
+### Linux
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.sh | bash
+```
+
+### macOS
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.zsh | zsh
+```
+
+Same menu on every platform. No sudo, Python or Node.js needed. Details in [docs/](docs/).
 
 ## Catalog
 

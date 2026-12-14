@@ -2,9 +2,9 @@
 
 **বাংলা-প্রথম। নিরাপত্তা-প্রথম। এক কমান্ডে ইনস্টল।**
 
-[English README](README.en.md) · `v0.1.0` (pre-release) · Windows 10/11 · লাইসেন্স: MIT
+[English README](README.en.md) · `v0.2.0` (pre-release) · Windows · Linux · macOS · লাইসেন্স: MIT
 
-> ⚠️ **এটি একটি প্রি-রিলিজ।** Windows ইনস্টলার প্রস্তুত এবং GitHub-এর Windows মেশিনে স্বয়ংক্রিয়ভাবে পরীক্ষিত। Linux ও macOS ইনস্টলার আসছে।
+> ⚠️ **এটি একটি প্রি-রিলিজ।** তিনটি প্ল্যাটফর্মের ইনস্টলারই GitHub-এর আসল Windows, Linux ও macOS মেশিনে স্বয়ংক্রিয়ভাবে পরীক্ষিত। macOS এখনো আসল Mac-এ পরীক্ষা হয়নি।
 
 ## কেন এই প্রজেক্ট?
 
@@ -19,13 +19,13 @@
 PowerShell খুলে চালান:
 
 ```powershell
-irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.1.0/install.ps1 | iex
+irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.ps1 | iex
 ```
 
 ### আরও নিরাপদ পদ্ধতি (সুপারিশকৃত): আগে ডাউনলোড, দেখে নিন, তারপর চালান
 
 ```powershell
-irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.1.0/install.ps1 -OutFile install.ps1
+irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.ps1 -OutFile install.ps1
 notepad install.ps1
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
@@ -35,6 +35,20 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 ### আনইনস্টল
 
 মেনু থেকে **৮** বেছে নিন, অথবা `uninstall.ps1` চালান। এটি **শুধু এই টুলের ইনস্টল করা** ফন্ট সরায়, আপনার অন্য কোনো ফন্টে হাত দেয় না।
+
+### Linux
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.sh | bash
+```
+
+### macOS
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.zsh | zsh
+```
+
+Linux ও macOS-এও একই মেনু আসে। কোনো sudo, Python বা Node.js লাগে না। বিস্তারিত: [docs/](docs/)।
 
 ## কোন ফন্ট আছে?
 

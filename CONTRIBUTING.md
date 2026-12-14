@@ -9,7 +9,7 @@ Thank you for helping. The rule that matters most: **a small verified catalog be
 3. Link files with a **commit-pinned** URL (full 40-character SHA for GitHub raw links).
 4. Download the file yourself and compute `sha256` and `size_bytes`.
 5. Add the entry to the right `catalog/*.json` file (copy an existing entry), `status: "verified"`.
-6. Run `python tests/validate_catalog.py --verify-hashes` and open a pull request.
+6. Run `python tests/build_tsv.py` (regenerates `core/fonts.tsv`) and `python tests/validate_catalog.py --verify-hashes`, then open a pull request.
 
 Fonts you cannot verify may be added as `"status": "pending-audit"` with an empty `files` list.
 

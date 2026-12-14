@@ -1,4 +1,4 @@
-name: Validate catalog and installer
+name: Validate catalog and installers
 
 on:
   push:
@@ -20,6 +20,15 @@ jobs:
           python-version: "3.12"
       - name: Validate catalog structure and policy
         run: python tests/validate_catalog.py
+      - name: Shared font table is in sync with the catalog
+        run: python tests/build_tsv.py --check
+      - name: install.sh and install.zsh are identical
+        run: cmp install.sh install.zsh
+      - name: Shell syntax check
+        run: |
+          sh -n install.sh
+          sh -n uninstall.sh
+          sh -n uninstall.zsh
       - name: Download every font and verify SHA-256
         run: python tests/validate_catalog.py --verify-hashes
 
@@ -35,20 +44,51 @@ jobs:
             [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $f), [ref]$tok, [ref]$errs)
             if ($errs.Count) { $errs | ForEach-Object { Write-Error "$f : $($_.Message)" }; exit 1 }
           }
-      - name: Install, check, update, uninstall (real Windows runner)
+      - name: A fresh copy must still start after set-username (regression test)
         shell: powershell
         run: |
-          # CI copy: replace the placeholder so the environment check passes; the catalog is read locally.
-          (Get-Content install.ps1 -Raw).Replace('Hasnat26/Universal-Font-Installer','ci/Universal-Font-Installer') | Set-Content ci-install.ps1 -Encoding ASCII
+          $tmp = Join-Path $env:RUNNER_TEMP 'pristine'
+          New-Item -ItemType Directory -Path "$tmp\tools","$tmp\catalog" -Force | Out-Null
+          Copy-Item install.ps1 $tmp
+          Copy-Item tools\set-username.ps1 "$tmp\tools"
+          Copy-Item catalog\*.json "$tmp\catalog"
+          $p = Join-Path $tmp 'install.ps1'
+          $t = [IO.File]::ReadAllText($p).Replace($env:GITHUB_REPOSITORY, 'Hasnat26/Universal-Font-Installer')
+          [IO.File]::WriteAllText($p, $t, (New-Object Text.UTF8Encoding($false)))
+          Push-Location $tmp
+          .\tools\set-username.ps1 -Username ci-test
+          Pop-Location
+          $env:UFI_BASEURL = $tmp; $env:UFI_YES = '1'; $env:UFI_DRYRUN = '1'; $env:UFI_CHOICE = '1'
+          & $p
+      - name: Install, check, update, uninstall on a real Windows runner
+        shell: powershell
+        run: |
           $env:UFI_BASEURL = $env:GITHUB_WORKSPACE
           $env:UFI_YES = '1'
           $dir = Join-Path $env:LOCALAPPDATA 'Microsoft\Windows\Fonts'
-          $env:UFI_CHOICE = '5'; & .\ci-install.ps1
+          $env:UFI_CHOICE = '5'; & .\install.ps1
           if (-not (Test-Path (Join-Path $dir 'HindSiliguri-Regular.ttf'))) { throw 'Hind Siliguri was not installed' }
-          $env:UFI_CHOICE = '6'; & .\ci-install.ps1
-          $env:UFI_CHOICE = '5'; & .\ci-install.ps1   # second run must skip everything
-          $env:UFI_CHOICE = '7'; & .\ci-install.ps1
-          $env:UFI_CHOICE = '8'; & .\ci-install.ps1
+          $env:UFI_CHOICE = '6'; & .\install.ps1
+          $env:UFI_CHOICE = '5'; & .\install.ps1   # second run must skip everything
+          $env:UFI_CHOICE = '7'; & .\install.ps1
+          $env:UFI_CHOICE = '8'; & .\install.ps1
           if (Test-Path (Join-Path $dir 'HindSiliguri-Regular.ttf')) { throw 'Uninstall left files behind' }
           $m = Get-Content (Join-Path $env:LOCALAPPDATA 'UniversalFontInstaller\manifest.json') -Raw | ConvertFrom-Json
           if (@($m.entries).Count -ne 0) { throw 'Manifest not empty after uninstall' }
+
+  linux-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh tests/shell_lifecycle.sh sh install.sh
+      - run: sh tests/shell_lifecycle.sh bash install.sh
+      - run: |
+          sudo apt-get install -y zsh >/dev/null
+          sh tests/shell_lifecycle.sh zsh install.zsh
+
+  macos-smoke:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh tests/shell_lifecycle.sh zsh install.zsh
+      - run: sh tests/shell_lifecycle.sh sh install.sh
