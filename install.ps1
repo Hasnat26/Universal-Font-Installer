@@ -60,8 +60,8 @@ function Invoke-UniversalFontInstaller {
         if ([Environment]::OSVersion.Version.Build -lt 17763) {
             throw 'Per-user font installation needs Windows 10 version 1809 (build 17763) or newer.'
         }
-        if ($BaseUrl -like '*Hasnat26*') {
-            throw 'This copy still contains the Hasnat26 placeholder. Run tools\set-username.ps1 first.'
+        if ($Repo -like ('*' + 'USER' + 'NAME' + '*')) {
+            throw 'This copy still contains the placeholder username. Run tools\set-username.ps1 first.'
         }
         try {
             [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
