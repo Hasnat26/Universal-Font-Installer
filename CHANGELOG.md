@@ -8,7 +8,7 @@
 - Word compatibility sample documents
 
 ### Changed
-- English is now the main README; Bangla moved to README.bn.md
+- Redesigned English README with banner, demo and font preview; removed the Bangla README
 
 ## [0.2.0] - Unreleased (pre-release)
 
@@ -29,7 +29,7 @@
 - Windows installer and uninstaller (user-level, SHA-256 verified, rollback, manifest-based uninstall)
 - Catalog: 3 Bangla Unicode, 6 Bangla design, 5 English fonts verified; others listed as `pending-audit`
 - Catalog validator and GitHub Actions workflow (including a real Windows smoke test)
-- Bangla and English README, SECURITY.md, CONTRIBUTING.md
+- README, SECURITY.md, CONTRIBUTING.md
 
 ### Not yet
 - Linux and macOS installers

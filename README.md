@@ -1,26 +1,44 @@
-# Universal Font Installer
+<div align="center">
 
-**Bangla-First. Secure by Design. One Command Installation.**
+<img src="assets/social/social-preview.png" alt="Universal Font Installer: Bangla (Bengali) font installer for Windows, Linux and macOS" width="100%">
 
-[বাংলা README](README.bn.md) · `v0.2.0` (pre-release) · Windows · Linux · macOS · License: MIT
+# Universal Font Installer — Bangla (Bengali) Fonts in One Command
 
-> **Pre-release.** All three installers are tested automatically on real Windows, Linux and macOS runners in GitHub Actions. macOS has not yet been tested on a physical Mac.
+**Fix missing Bangla fonts in Word and DOCX files on Windows, Linux and macOS.**
 
-## Why
+[![CI](https://github.com/Hasnat26/Universal-Font-Installer/actions/workflows/validate-catalog.yml/badge.svg)](https://github.com/Hasnat26/Universal-Font-Installer/actions/workflows/validate-catalog.yml)
+[![Release](https://img.shields.io/github/v/release/Hasnat26/Universal-Font-Installer?include_prereleases)](https://github.com/Hasnat26/Universal-Font-Installer/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-blue)
 
-- Bangla DOCX files (including AI-generated ones) break on computers that lack the right fonts.
-- Useful Bangla fonts for office documents, posters and slides are hard to find safely.
-- Downloading fonts from random sites is risky.
+[Install](#install) · [Fonts](#fonts) · [Security](#security) · [FAQ](#faq) · [Contribute](#contributing)
 
-This tool installs **verified** fonts from **official upstream sources**, **checked by SHA-256**, for the **current user only** (no administrator rights).
+</div>
 
-## Quick install (Windows)
+## Install
+
+**Windows (PowerShell)**
 
 ```powershell
 irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.ps1 | iex
 ```
 
-### Safer: download, review, then run (recommended)
+**Linux**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.sh | bash
+```
+
+**macOS**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.zsh | zsh
+```
+
+Pick **5** in the menu for the recommended set, then restart your apps.
+
+<details>
+<summary>Prefer to read the script before running it?</summary>
 
 ```powershell
 irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.ps1 -OutFile install.ps1
@@ -28,48 +46,68 @@ notepad install.ps1
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-A menu lets you install Bangla Unicode, design or English fonts, install everything recommended, check, update, or uninstall. Uninstall removes **only** fonts this tool installed.
+</details>
 
-### Linux
+<div align="center"><img src="assets/demo.gif" alt="Terminal demo: installing Bangla and English fonts" width="760"><br><sub>Replay of real output from the Linux installer.</sub></div>
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.sh | bash
-```
+## Why
 
-### macOS
+- A Bangla document looks broken or reflows on a computer that lacks its fonts.
+- Good Bangla fonts are scattered, and random download sites are risky.
+- Installing fonts one by one is slow.
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.zsh | zsh
-```
+## Features
 
-Same menu on every platform. No sudo, Python or Node.js needed. Details in [docs/](docs/).
+- **One command** on Windows, Linux and macOS
+- **Verified downloads:** HTTPS, SHA-256, size and file-header checks
+- **No admin or sudo:** installs for the current user only
+- **Clean uninstall:** removes only what this tool installed
+- **Safe failures:** rolls back a failed install
+- **No telemetry**, no Python or Node.js needed
 
-## Catalog
+## Fonts
 
-| Category | Verified fonts |
+14 open-licensed font families:
+
+| Category | Fonts |
 |---|---|
 | Bangla Unicode | Noto Sans Bengali, Noto Serif Bengali, Hind Siliguri |
 | Bangla design | Anek Bangla, Baloo Da 2, Galada, Atma, Mina, Tiro Bangla |
-| English essentials | Inter, Roboto, Open Sans, Lato, Montserrat |
-| Legacy (Bijoy/ANSI) | none yet: licenses must be audited first |
+| English | Inter, Roboto, Open Sans, Lato, Montserrat |
 
-Fonts marked `pending-audit` (SolaimanLipi, Kalpurush, Siyam Rupali, Nikosh, SutonnyMJ, ...) are listed but never downloaded until redistribution rights are confirmed.
-
-## Honest limitations
-
-- Installing a font does not fix every DOCX problem: encoding, embedded fonts and Word rendering matter too.
-- Installing a legacy ANSI font does not convert ANSI text to Unicode. Conversion is out of scope.
-- Avro and Bijoy are keyboard/input software, not fonts. This tool installs no keyboards.
-- Several catalog fonts are variable fonts; Word may expose only named instances.
+<img src="assets/fonts-preview.png" alt="Preview of all Bangla and English fonts in the catalog" width="100%">
 
 ## Security
 
-HTTPS only, SHA-256 + size + header checks, commit-pinned URLs, user-level install, rollback on failure, no telemetry. See [SECURITY.md](SECURITY.md).
+Every file is pinned by commit URL and SHA-256. Scripts are plain text you can read. See [SECURITY.md](SECURITY.md) and the [security design](docs/security-architecture.md).
+
+## FAQ
+
+**Will this fix every broken Bangla DOCX?**
+No. It fixes missing-font cases. Encoding, embedded fonts and Word rendering also matter.
+
+**Does it support Bijoy, SutonnyMJ, SolaimanLipi or Kalpurush?**
+Not yet. These stay out until their redistribution rights are confirmed. Installing a legacy font would not convert ANSI text to Unicode anyway.
+
+**Does it install Avro or Bijoy keyboards?**
+No. It installs fonts only.
+
+**Word does not show the new font. What now?**
+Close every Word window and reopen it. See [troubleshooting](docs/troubleshooting.md).
+
+**Is it stable?**
+This is a pre-release. It is tested automatically on GitHub's Windows, Linux and macOS runners, but not yet on a physical Mac.
+
+## Documentation
+
+[Windows](docs/windows.md) · [Linux](docs/linux.md) · [macOS](docs/macos.md) · [Font licensing](docs/font-licensing.md) · [Troubleshooting](docs/troubleshooting.md)
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). A font enters the catalog only with a verified source, license and SHA-256.
+Bug reports, font suggestions and license checks are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+If this tool saved your document, a ⭐ helps others find it.
 
 ## License
 
-Installer code: [MIT](LICENSE). Fonts are not in this repository; each keeps its own license (mostly SIL OFL 1.1).
+Installer code: [MIT](LICENSE). Fonts are downloaded from upstream and keep their own licenses (mostly SIL OFL 1.1).
