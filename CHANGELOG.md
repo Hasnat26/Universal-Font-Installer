@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+- Manual release workflow (ZIP and checksums)
+- License question issue template
+- Word compatibility sample documents
+
 ## [0.2.0] - Unreleased (pre-release)
 
 ### Added
