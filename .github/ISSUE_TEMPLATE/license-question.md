@@ -1,14 +1,14 @@
 ---
-name: License question / ফন্ট লাইসেন্স প্রশ্ন
+name: License question
 about: Question or concern about a font's license or source
 title: "[License] "
 labels: license
 ---
 
-**Font / ফন্ট:**
+**Font:**
 
-**Official source URL / অফিসিয়াল সোর্স:**
+**Official source URL:**
 
-**License text URL / লাইসেন্সের লিংক:**
+**License text URL:**
 
-**Question or concern / প্রশ্ন:**
+**Question or concern:**

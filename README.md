@@ -1,28 +1,26 @@
 # Universal Font Installer
 
-**বাংলা-প্রথম। নিরাপত্তা-প্রথম। এক কমান্ডে ইনস্টল।**
+**Bangla-First. Secure by Design. One Command Installation.**
 
-[English README](README.en.md) · `v0.2.0` (pre-release) · Windows · Linux · macOS · লাইসেন্স: MIT
+[বাংলা README](README.bn.md) · `v0.2.0` (pre-release) · Windows · Linux · macOS · License: MIT
 
-> ⚠️ **এটি একটি প্রি-রিলিজ।** তিনটি প্ল্যাটফর্মের ইনস্টলারই GitHub-এর আসল Windows, Linux ও macOS মেশিনে স্বয়ংক্রিয়ভাবে পরীক্ষিত। macOS এখনো আসল Mac-এ পরীক্ষা হয়নি।
+> **Pre-release.** All three installers are tested automatically on real Windows, Linux and macOS runners in GitHub Actions. macOS has not yet been tested on a physical Mac.
 
-## কেন এই প্রজেক্ট?
+## Why
 
-- AI দিয়ে বানানো বাংলা DOCX অন্য কম্পিউটারে খুললে ফন্টের অভাবে লেখা ভেঙে যায়।
-- অফিস ডকুমেন্ট, পোস্টার বা প্রেজেন্টেশনের জন্য দরকারি বাংলা ফন্ট খুঁজে পাওয়া কঠিন।
-- অজানা সাইট থেকে ফন্ট নামানো ঝুঁকিপূর্ণ।
+- Bangla DOCX files (including AI-generated ones) break on computers that lack the right fonts.
+- Useful Bangla fonts for office documents, posters and slides are hard to find safely.
+- Downloading fonts from random sites is risky.
 
-এই টুল **যাচাইকৃত** ফন্ট, **অফিসিয়াল সোর্স** থেকে, **SHA-256 মিলিয়ে**, **অ্যাডমিন অধিকার ছাড়া** শুধু আপনার ইউজারের জন্য ইনস্টল করে।
+This tool installs **verified** fonts from **official upstream sources**, **checked by SHA-256**, for the **current user only** (no administrator rights).
 
-## দ্রুত ইনস্টল (Windows)
-
-PowerShell খুলে চালান:
+## Quick install (Windows)
 
 ```powershell
 irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.ps1 | iex
 ```
 
-### আরও নিরাপদ পদ্ধতি (সুপারিশকৃত): আগে ডাউনলোড, দেখে নিন, তারপর চালান
+### Safer: download, review, then run (recommended)
 
 ```powershell
 irm https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.ps1 -OutFile install.ps1
@@ -30,11 +28,7 @@ notepad install.ps1
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-একটি মেনু আসবে: বাংলা Unicode ফন্ট, ডিজাইন ফন্ট, ইংরেজি ফন্ট, সব সুপারিশকৃত ফন্ট, ইনস্টল-করা ফন্ট যাচাই, আপডেট ও আনইনস্টল।
-
-### আনইনস্টল
-
-মেনু থেকে **৮** বেছে নিন, অথবা `uninstall.ps1` চালান। এটি **শুধু এই টুলের ইনস্টল করা** ফন্ট সরায়, আপনার অন্য কোনো ফন্টে হাত দেয় না।
+A menu lets you install Bangla Unicode, design or English fonts, install everything recommended, check, update, or uninstall. Uninstall removes **only** fonts this tool installed.
 
 ### Linux
 
@@ -48,34 +42,34 @@ curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v
 curl -fsSL https://raw.githubusercontent.com/Hasnat26/Universal-Font-Installer/v0.2.0/install.zsh | zsh
 ```
 
-Linux ও macOS-এও একই মেনু আসে। কোনো sudo, Python বা Node.js লাগে না। বিস্তারিত: [docs/](docs/)।
+Same menu on every platform. No sudo, Python or Node.js needed. Details in [docs/](docs/).
 
-## কোন ফন্ট আছে?
+## Catalog
 
-| ক্যাটাগরি | যাচাইকৃত ফন্ট |
+| Category | Verified fonts |
 |---|---|
-| বাংলা Unicode | Noto Sans Bengali, Noto Serif Bengali, Hind Siliguri |
-| বাংলা ডিজাইন | Anek Bangla, Baloo Da 2, Galada, Atma, Mina, Tiro Bangla |
-| ইংরেজি | Inter, Roboto, Open Sans, Lato, Montserrat |
-| Legacy (Bijoy/ANSI) | এখনো নেই: license যাচাই বাকি |
+| Bangla Unicode | Noto Sans Bengali, Noto Serif Bengali, Hind Siliguri |
+| Bangla design | Anek Bangla, Baloo Da 2, Galada, Atma, Mina, Tiro Bangla |
+| English essentials | Inter, Roboto, Open Sans, Lato, Montserrat |
+| Legacy (Bijoy/ANSI) | none yet: licenses must be audited first |
 
-SolaimanLipi, Kalpurush, Siyam Rupali, Nikosh, SutonnyMJ ও আরও কিছু ফন্ট `pending-audit` অবস্থায় আছে। redistribution অধিকার নিশ্চিত না হওয়া পর্যন্ত এগুলো ডাউনলোড করা হয় না। বিস্তারিত: [`catalog/`](catalog/)।
+Fonts marked `pending-audit` (SolaimanLipi, Kalpurush, Siyam Rupali, Nikosh, SutonnyMJ, ...) are listed but never downloaded until redistribution rights are confirmed.
 
-## গুরুত্বপূর্ণ সীমাবদ্ধতা (সততার সঙ্গে)
+## Honest limitations
 
-- **ফন্ট ইনস্টল করলেই সব DOCX ঠিক হয় না।** ডকুমেন্টের encoding, embedded font ও Word-এর rendering-ও ভূমিকা রাখে।
-- **Legacy/ANSI ফন্ট ইনস্টল করলে ANSI লেখা Unicode হয়ে যায় না।** ANSI → Unicode কনভার্সন এই টুলের স্কোপের বাইরে।
-- Avro ও Bijoy হলো typing সফটওয়্যার, ফন্ট নয়। এই টুল কোনো keyboard ইনস্টল করে না।
-- Noto, Inter, Roboto ইত্যাদি **variable font**। Word সব ভ্যারিয়েন্ট না-ও দেখাতে পারে। Hind Siliguri ও Lato-র static ফাইল Word-এ বেশি নির্ভরযোগ্য।
+- Installing a font does not fix every DOCX problem: encoding, embedded fonts and Word rendering matter too.
+- Installing a legacy ANSI font does not convert ANSI text to Unicode. Conversion is out of scope.
+- Avro and Bijoy are keyboard/input software, not fonts. This tool installs no keyboards.
+- Several catalog fonts are variable fonts; Word may expose only named instances.
 
-## নিরাপত্তা
+## Security
 
-শুধু HTTPS · প্রতিটি ফাইলের SHA-256, সাইজ ও ফাইল-হেডার যাচাই · commit-pinned URL · ইউজার-লেভেল ইনস্টল · ব্যর্থ হলে rollback · কোনো টেলিমেট্রি নেই। বিস্তারিত: [SECURITY.md](SECURITY.md)।
+HTTPS only, SHA-256 + size + header checks, commit-pinned URLs, user-level install, rollback on failure, no telemetry. See [SECURITY.md](SECURITY.md).
 
-## সহযোগিতা
+## Contributing
 
-নতুন ফন্ট প্রস্তাব, বাগ রিপোর্ট বা license যাচাইয়ে সাহায্য করুন: [CONTRIBUTING.md](CONTRIBUTING.md)। কোনো ফন্ট ক্যাটালগে ঢুকতে হলে তার **উৎস, license ও SHA-256 যাচাই** লাগবে। ৫০টি যাচাইকৃত ফন্ট ৫০০টি অযাচাইকৃতের চেয়ে ভালো।
+See [CONTRIBUTING.md](CONTRIBUTING.md). A font enters the catalog only with a verified source, license and SHA-256.
 
-## লাইসেন্স
+## License
 
-ইনস্টলার কোড: [MIT](LICENSE)। ফন্টগুলো এই রিপোতে নেই। প্রতিটি ফন্ট তার নিজস্ব license-এ (বেশিরভাগ SIL OFL 1.1) আপস্ট্রিম থেকে নামানো হয়।
+Installer code: [MIT](LICENSE). Fonts are not in this repository; each keeps its own license (mostly SIL OFL 1.1).

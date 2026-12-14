@@ -7,6 +7,9 @@
 - License question issue template
 - Word compatibility sample documents
 
+### Changed
+- English is now the main README; Bangla moved to README.bn.md
+
 ## [0.2.0] - Unreleased (pre-release)
 
 ### Added
