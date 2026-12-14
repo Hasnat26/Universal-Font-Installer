@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "catalog": "bangla-legacy",
+  "description": "Legacy ANSI/Bijoy-era Bangla fonts. Installing a font does not convert ANSI text to Unicode.",
+  "fonts": [
+    {
+      "id": "sutonnymj",
+      "family": "SutonnyMJ",
+      "category": "bangla-legacy",
+      "encoding": "ansi",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Legacy ANSI/Bijoy font. Redistribution rights must be verified first. Installing it does not convert ANSI text to Unicode.",
+      "files": []
+    },
+    {
+      "id": "kalpurush-ansi",
+      "family": "Kalpurush ANSI",
+      "category": "bangla-legacy",
+      "encoding": "ansi",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Legacy ANSI/Bijoy font. Redistribution rights must be verified first. Installing it does not convert ANSI text to Unicode.",
+      "files": []
+    },
+    {
+      "id": "siyam-rupali-ansi",
+      "family": "Siyam Rupali ANSI",
+      "category": "bangla-legacy",
+      "encoding": "ansi",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Legacy ANSI/Bijoy font. Redistribution rights must be verified first. Installing it does not convert ANSI text to Unicode.",
+      "files": []
+    },
+    {
+      "id": "nikosh-legacy",
+      "family": "Nikosh legacy variants",
+      "category": "bangla-legacy",
+      "encoding": "ansi",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Legacy ANSI/Bijoy font. Redistribution rights must be verified first. Installing it does not convert ANSI text to Unicode.",
+      "files": []
+    }
+  ]
+}

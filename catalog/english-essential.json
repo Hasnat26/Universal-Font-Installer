@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "catalog": "english-essential",
+  "description": "Essential English fonts for office documents and presentations.",
+  "fonts": [
+    {
+      "id": "inter",
+      "family": "Inter",
+      "category": "english-essential",
+      "encoding": "latin",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/inter/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/inter",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": true,
+      "status": "verified",
+      "notes": "Variable font: Word and some apps expose only named instances.",
+      "files": [
+        {
+          "filename": "Inter-Variable.ttf",
+          "display_name": "Inter Variable (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+          "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+          "size_bytes": 876576
+        }
+      ]
+    },
+    {
+      "id": "roboto",
+      "family": "Roboto",
+      "category": "english-essential",
+      "encoding": "latin",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/roboto/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/roboto",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": true,
+      "status": "verified",
+      "notes": "Variable font: Word and some apps expose only named instances.",
+      "files": [
+        {
+          "filename": "Roboto-Variable.ttf",
+          "display_name": "Roboto Variable (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/roboto/Roboto%5Bwdth%2Cwght%5D.ttf",
+          "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+          "size_bytes": 488584
+        }
+      ]
+    },
+    {
+      "id": "open-sans",
+      "family": "Open Sans",
+      "category": "english-essential",
+      "encoding": "latin",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/opensans/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/opensans",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": true,
+      "status": "verified",
+      "notes": "Variable font: Word and some apps expose only named instances.",
+      "files": [
+        {
+          "filename": "OpenSans-Variable.ttf",
+          "display_name": "Open Sans Variable (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/opensans/OpenSans%5Bwdth%2Cwght%5D.ttf",
+          "sha256": "36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878",
+          "size_bytes": 532636
+        }
+      ]
+    },
+    {
+      "id": "lato",
+      "family": "Lato",
+      "category": "english-essential",
+      "encoding": "latin",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lato/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lato",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": true,
+      "status": "verified",
+      "notes": "Static weights.",
+      "files": [
+        {
+          "filename": "Lato-Regular.ttf",
+          "display_name": "Lato Regular (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lato/Lato-Regular.ttf",
+          "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251",
+          "size_bytes": 656568
+        },
+        {
+          "filename": "Lato-Italic.ttf",
+          "display_name": "Lato Italic (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lato/Lato-Italic.ttf",
+          "sha256": "e399c44efe1387100531d26c7e4800c5d12251b890d6654a3098c7c679cb1786",
+          "size_bytes": 722900
+        },
+        {
+          "filename": "Lato-Bold.ttf",
+          "display_name": "Lato Bold (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lato/Lato-Bold.ttf",
+          "sha256": "8a0aace75d33794eece4b28187bfc1df0bbd2888b5d8a56e01788c8d65d16be1",
+          "size_bytes": 656544
+        },
+        {
+          "filename": "Lato-BoldItalic.ttf",
+          "display_name": "Lato BoldItalic (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lato/Lato-BoldItalic.ttf",
+          "sha256": "62c1b7f0d2e74b45960154c3520efc337b553db0961bfdc950d5618334596cc8",
+          "size_bytes": 698364
+        }
+      ]
+    },
+    {
+      "id": "montserrat",
+      "family": "Montserrat",
+      "category": "english-essential",
+      "encoding": "latin",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/montserrat/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/montserrat",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": true,
+      "status": "verified",
+      "notes": "Variable font: Word and some apps expose only named instances.",
+      "files": [
+        {
+          "filename": "Montserrat-Variable.ttf",
+          "display_name": "Montserrat Variable (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/montserrat/Montserrat%5Bwght%5D.ttf",
+          "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+          "size_bytes": 744936
+        }
+      ]
+    },
+    {
+      "id": "liberation-sans",
+      "family": "Liberation Sans",
+      "category": "english-essential",
+      "encoding": "latin",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Not in the pinned google/fonts snapshot; add from the official liberationfonts release after audit.",
+      "files": []
+    }
+  ]
+}

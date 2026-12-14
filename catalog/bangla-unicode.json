@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "catalog": "bangla-unicode",
+  "description": "Bangla Unicode fonts for documents, Word and PDF.",
+  "fonts": [
+    {
+      "id": "noto-sans-bengali",
+      "family": "Noto Sans Bengali",
+      "category": "bangla-unicode",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notosansbengali/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notosansbengali",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": true,
+      "status": "verified",
+      "notes": "Variable font: Word and some apps expose only named instances.",
+      "files": [
+        {
+          "filename": "NotoSansBengali-Variable.ttf",
+          "display_name": "Noto Sans Bengali Variable (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notosansbengali/NotoSansBengali%5Bwdth%2Cwght%5D.ttf",
+          "sha256": "dcd42978094e584a849c84a51450eeac40c8826057d566ea6d4b9627a403a05a",
+          "size_bytes": 463668
+        }
+      ]
+    },
+    {
+      "id": "noto-serif-bengali",
+      "family": "Noto Serif Bengali",
+      "category": "bangla-unicode",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoserifbengali/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoserifbengali",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": true,
+      "status": "verified",
+      "notes": "Variable font: Word and some apps expose only named instances.",
+      "files": [
+        {
+          "filename": "NotoSerifBengali-Variable.ttf",
+          "display_name": "Noto Serif Bengali Variable (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoserifbengali/NotoSerifBengali%5Bwdth%2Cwght%5D.ttf",
+          "sha256": "083180a7b47cf3b101ed55a8724aa1b38869daa9baf23b7cf198f9d225365aba",
+          "size_bytes": 981812
+        }
+      ]
+    },
+    {
+      "id": "hind-siliguri",
+      "family": "Hind Siliguri",
+      "category": "bangla-unicode",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/hindsiliguri/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/hindsiliguri",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": true,
+      "status": "verified",
+      "notes": "Static weights; works well in Word.",
+      "files": [
+        {
+          "filename": "HindSiliguri-Light.ttf",
+          "display_name": "Hind Siliguri Light (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/hindsiliguri/HindSiliguri-Light.ttf",
+          "sha256": "9d55d0dcc9b54cb0870ae5d5b24caf8d3ca9f304cd90ee6f4fe1e6c8ef833e5a",
+          "size_bytes": 259344
+        },
+        {
+          "filename": "HindSiliguri-Regular.ttf",
+          "display_name": "Hind Siliguri Regular (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/hindsiliguri/HindSiliguri-Regular.ttf",
+          "sha256": "45071a7da902a74877f432722f525d00502d61aef71fca4cab3da8a23156c33d",
+          "size_bytes": 250052
+        },
+        {
+          "filename": "HindSiliguri-Medium.ttf",
+          "display_name": "Hind Siliguri Medium (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/hindsiliguri/HindSiliguri-Medium.ttf",
+          "sha256": "f2759c530d647720a4d4e99faef3c2d150e1452193a9c83fb81c8d29805c13ea",
+          "size_bytes": 266516
+        },
+        {
+          "filename": "HindSiliguri-SemiBold.ttf",
+          "display_name": "Hind Siliguri SemiBold (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/hindsiliguri/HindSiliguri-SemiBold.ttf",
+          "sha256": "92a9a68240883467830b87b2568242a59e68d4535e9e15f087650e12c4aaca83",
+          "size_bytes": 272740
+        },
+        {
+          "filename": "HindSiliguri-Bold.ttf",
+          "display_name": "Hind Siliguri Bold (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/hindsiliguri/HindSiliguri-Bold.ttf",
+          "sha256": "d135765781d1a4aebc7dd4a2af221427ec8689060121d8a48b19bca3eeb3977e",
+          "size_bytes": 287660
+        }
+      ]
+    },
+    {
+      "id": "solaimanlipi",
+      "family": "SolaimanLipi",
+      "category": "bangla-unicode",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    },
+    {
+      "id": "kalpurush",
+      "family": "Kalpurush",
+      "category": "bangla-unicode",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    },
+    {
+      "id": "siyam-rupali",
+      "family": "Siyam Rupali",
+      "category": "bangla-unicode",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    },
+    {
+      "id": "nikosh",
+      "family": "Nikosh",
+      "category": "bangla-unicode",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    }
+  ]
+}

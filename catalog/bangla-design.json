@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "catalog": "bangla-design",
+  "description": "Bangla display and creative fonts.",
+  "fonts": [
+    {
+      "id": "anek-bangla",
+      "family": "Anek Bangla",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/anekbangla/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/anekbangla",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": false,
+      "status": "verified",
+      "notes": "Variable font: Word and some apps expose only named instances.",
+      "files": [
+        {
+          "filename": "AnekBangla-Variable.ttf",
+          "display_name": "Anek Bangla Variable (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/anekbangla/AnekBangla%5Bwdth%2Cwght%5D.ttf",
+          "sha256": "8b4ec2eaf7400ea9903718a4addf3135475292e6e0b04db7735d0f999289d919",
+          "size_bytes": 1344456
+        }
+      ]
+    },
+    {
+      "id": "baloo-da-2",
+      "family": "Baloo Da 2",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/balooda2/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/balooda2",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": false,
+      "status": "verified",
+      "notes": "Variable font: Word and some apps expose only named instances.",
+      "files": [
+        {
+          "filename": "BalooDa2-Variable.ttf",
+          "display_name": "Baloo Da 2 Variable (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/balooda2/BalooDa2%5Bwght%5D.ttf",
+          "sha256": "8b62a8c4dbe659be5e4d40c19b7b3012120335b333205c5aa101b45cdb449cff",
+          "size_bytes": 451504
+        }
+      ]
+    },
+    {
+      "id": "galada",
+      "family": "Galada",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/galada/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/galada",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": false,
+      "status": "verified",
+      "notes": "Decorative display face.",
+      "files": [
+        {
+          "filename": "Galada-Regular.ttf",
+          "display_name": "Galada Regular (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/galada/Galada-Regular.ttf",
+          "sha256": "acc22b41ee470dc542e15b5f8907c7fbebef1b9c01eb20e4127bdbf052b006ee",
+          "size_bytes": 187776
+        }
+      ]
+    },
+    {
+      "id": "atma",
+      "family": "Atma",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atma/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atma",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": false,
+      "status": "verified",
+      "notes": "Rounded display face.",
+      "files": [
+        {
+          "filename": "Atma-Light.ttf",
+          "display_name": "Atma Light (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atma/Atma-Light.ttf",
+          "sha256": "44d29f1887173928289709a47ef6b6b5259209ac2349a8622922316a697f497c",
+          "size_bytes": 218972
+        },
+        {
+          "filename": "Atma-Regular.ttf",
+          "display_name": "Atma Regular (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atma/Atma-Regular.ttf",
+          "sha256": "3ddd9e02b4b6077b25c07f5d1f4411c9071e5030a4124d77dcd5a04fa292b921",
+          "size_bytes": 220344
+        },
+        {
+          "filename": "Atma-Medium.ttf",
+          "display_name": "Atma Medium (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atma/Atma-Medium.ttf",
+          "sha256": "369d9788c926ea6f3650999617beb348238f370d65b3d5d180d638c82ea3d82a",
+          "size_bytes": 220636
+        },
+        {
+          "filename": "Atma-SemiBold.ttf",
+          "display_name": "Atma SemiBold (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atma/Atma-SemiBold.ttf",
+          "sha256": "15b935a57290a675391c6ca6bac4bd7fc746ead44e35495d6dc2562b2265a28f",
+          "size_bytes": 219984
+        },
+        {
+          "filename": "Atma-Bold.ttf",
+          "display_name": "Atma Bold (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atma/Atma-Bold.ttf",
+          "sha256": "d55399f5bcdb78f60da7dbd6c5abfdc92510154361586ad1b07bca7ee739dba6",
+          "size_bytes": 216512
+        }
+      ]
+    },
+    {
+      "id": "mina",
+      "family": "Mina",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/mina/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/mina",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": false,
+      "status": "verified",
+      "notes": "Calligraphic text face.",
+      "files": [
+        {
+          "filename": "Mina-Regular.ttf",
+          "display_name": "Mina Regular (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/mina/Mina-Regular.ttf",
+          "sha256": "1ca8f5fb637e21fd6ce7cd4cc230b7284a90524ce93a696b838bbe3edd25ab7c",
+          "size_bytes": 151240
+        },
+        {
+          "filename": "Mina-Bold.ttf",
+          "display_name": "Mina Bold (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/mina/Mina-Bold.ttf",
+          "sha256": "eb125869e00d5e2fa33baa03344923141f31a5f10e1ae3fa65143cb2739fc318",
+          "size_bytes": 152604
+        }
+      ]
+    },
+    {
+      "id": "tiro-bangla",
+      "family": "Tiro Bangla",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "OFL-1.1",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/tirobangla/OFL.txt",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/tirobangla",
+      "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "recommended": false,
+      "status": "verified",
+      "notes": "Serif text face.",
+      "files": [
+        {
+          "filename": "TiroBangla-Regular.ttf",
+          "display_name": "Tiro Bangla Regular (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/tirobangla/TiroBangla-Regular.ttf",
+          "sha256": "a763523dc3f90a71962cb8d9400b8f0a86b40b2cb01676f165101a2967127ae4",
+          "size_bytes": 323776
+        },
+        {
+          "filename": "TiroBangla-Italic.ttf",
+          "display_name": "Tiro Bangla Italic (TrueType)",
+          "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/tirobangla/TiroBangla-Italic.ttf",
+          "sha256": "deb8330a56697cfabef8ff393c6d36af60531229b138bf9a3ffe834330cb03e1",
+          "size_bytes": 329576
+        }
+      ]
+    },
+    {
+      "id": "adorsholipi",
+      "family": "AdorshoLipi",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    },
+    {
+      "id": "aponalohit",
+      "family": "AponaLohit",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    },
+    {
+      "id": "bensen",
+      "family": "BenSen",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    },
+    {
+      "id": "bensen-handwriting",
+      "family": "BenSenHandwriting",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    },
+    {
+      "id": "akaash",
+      "family": "Akaash",
+      "category": "bangla-design",
+      "encoding": "unicode",
+      "license": "unknown",
+      "license_url": "",
+      "source": "",
+      "upstream_commit": "",
+      "recommended": false,
+      "status": "pending-audit",
+      "notes": "Source and license terms not yet verified.",
+      "files": []
+    }
+  ]
+}
