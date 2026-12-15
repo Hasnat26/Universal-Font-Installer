@@ -111,4 +111,4 @@ If this tool saved your document, a ⭐ helps others find it.
 
 ## License
 
-Installer code: [MIT](LICENSE). Fonts are downloaded from upstream and keep their own licenses (mostly SIL OFL 1.1).
+Installer code: [MIT](LICENSE). Fonts are downloaded from upstream and keep their own licenses (mostly SIL OFL 1.1). See [NOTICE.md](NOTICE.md).
