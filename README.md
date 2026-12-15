@@ -10,8 +10,9 @@
 [![Release](https://img.shields.io/github/v/release/Hasnat26/Universal-Font-Installer?include_prereleases)](https://github.com/Hasnat26/Universal-Font-Installer/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-blue)
+[![Open fonts](https://img.shields.io/badge/Catalog-14%20open%20font%20families-168a78)](#fonts)
 
-[Install](#install) · [Fonts](#fonts) · [Security](#security) · [FAQ](#faq) · [Contribute](#contributing)
+[Install](#install) · [Fonts](#fonts) · [Features](#features) · [Security](#security) · [FAQ](#faq) · [Contribute](#contributing)
 
 </div>
 
