@@ -6,15 +6,17 @@
 
 **Fix missing Bangla fonts in Word and DOCX files on Windows, Linux and macOS.**
 
-[![CI](https://github.com/Hasnat26/Universal-Font-Installer/actions/workflows/validate-catalog.yml/badge.svg)](https://github.com/Hasnat26/Universal-Font-Installer/actions/workflows/validate-catalog.yml)
-[![Release](https://img.shields.io/github/v/release/Hasnat26/Universal-Font-Installer?include_prereleases)](https://github.com/Hasnat26/Universal-Font-Installer/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-blue)
-[![Open fonts](https://img.shields.io/badge/Catalog-14%20open%20font%20families-168a78)](#fonts)
+[![CI](https://img.shields.io/github/actions/workflow/status/Hasnat26/Universal-Font-Installer/validate-catalog.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/Hasnat26/Universal-Font-Installer/actions/workflows/validate-catalog.yml)
+[![Release](https://img.shields.io/github/v/release/Hasnat26/Universal-Font-Installer?include_prereleases&style=for-the-badge&color=2563eb)](https://github.com/Hasnat26/Universal-Font-Installer/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-25324b?style=for-the-badge)](LICENSE)
+[![Platforms](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-0f766e?style=for-the-badge)](#install)
+[![Open fonts](https://img.shields.io/badge/Catalog-14%20open%20font%20families-168a78?style=for-the-badge)](#fonts)
 
 [Install](#install) · [Fonts](#fonts) · [Features](#features) · [Security](#security) · [FAQ](#faq) · [Contribute](#contributing)
 
 </div>
+
+---
 
 ## Install
 
